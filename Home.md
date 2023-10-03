@@ -1,1 +1,1 @@
-Welcome to the ToadLib-mod wiki!
+Welcome to the ToadLib wiki!
