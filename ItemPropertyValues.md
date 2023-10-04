@@ -1,5 +1,4 @@
-ItemPropertyValues — class containing a common Property values for items
-
+ItemPropertyValues — PropertyClass for item
 > Link : lib/api/util/value/ItemPropertyValues.class
 
 **Example**
