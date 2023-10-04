@@ -5,9 +5,9 @@ BlockUtils — class containig a utilities for blocks
 
 # BlockPropetyValues
 
-Link : `/lib/api/utils/values/BlockPropetyValues.class`
+> Link : `/lib/api/utils/values/BlockPropetyValues.class`
 
-* Example                                                                                                               
+**Example**                                                                                                               
 
 ```                                                                                                                       
 public static final RegistryObject<RotatedPillarBlock> EX = BLOCKS.register("ex", () -> new RotatedPillarBlock(BlockPropertyValues.plant()));
@@ -18,7 +18,7 @@ public static final RegistryObject<RotatedPillarBlock> EX = BLOCKS.register("ex"
 
 # BlockUtils
 
-Link : `/lib/api/util/ToadBlockUtils.class`
+> Link : `/lib/api/util/ToadBlockUtils.class`
 
 ### 1: `void registerFlammables(Block block, int spread, int flammability)` - Add flammable for block 
 
@@ -35,11 +35,11 @@ Example : `ToadBlockUtils.registerFlammables(Blocks.ACACIA_PLANKS, 5, 20);`
 * 1: `ItemLike item` block/item which should compost
 * 2: `float chance` chance fills the composter (1 lvl at a time) 
 
-Example : `ToadBlockUtils.registerCompostables(Blocks.ACACIA_LEAVES, 0.3F);`
+**Example** : `ToadBlockUtils.registerCompostables(Blocks.ACACIA_LEAVES, 0.3F);`
 
 ### 2: `boolean isTouchesLiquid(BlockGetter getter, BlockPos blockPos, BlockState state)` - check "block is touch liquid?"
 
-Example : 
+**Example** : 
 ```
 public class ExBlock extends Block {
   public ExBlock(Properties p) {
@@ -50,7 +50,7 @@ public class ExBlock extends Block {
      if (ToadBlockUtils.isTouchesLiquid(getter, pos, state)) this.setBlock(Blocks.AIR)
   }
 
-  //setBlock method
+  //setBlock method...
 
 }
 ```
