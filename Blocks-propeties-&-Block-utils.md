@@ -1,5 +1,5 @@
 
-BlockPropertyValues — class containing a common Property values for blocks
+BlockPropertyValues — PropertyClass for block
 
 BlockUtils — class containig a utilities for blocks
 
