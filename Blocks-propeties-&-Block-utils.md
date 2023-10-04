@@ -5,7 +5,7 @@ BlockUtils — class containig a utilities for blocks
 
 # BlockPropetyValues
 
-> Link : `/lib/api/utils/values/BlockPropetyValues.class`
+> Link : /lib/api/utils/values/BlockPropetyValues.class
 
 **Example**                                                                                                               
 
@@ -18,7 +18,7 @@ public static final RegistryObject<RotatedPillarBlock> EX = BLOCKS.register("ex"
 
 # BlockUtils
 
-> Link : `/lib/api/util/ToadBlockUtils.class`
+> Link : /lib/api/util/ToadBlockUtils.class
 
 ### 1: `void registerFlammables(Block block, int spread, int flammability)` - Add flammable for block 
 
