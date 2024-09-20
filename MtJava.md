@@ -1,4 +1,3 @@
-# MtJava
 
 > Link : lib/mtjava/...
 
