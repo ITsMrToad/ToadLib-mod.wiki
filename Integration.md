@@ -1,0 +1,43 @@
+Simple functional interface - ```lib/api/integration/Integration.class```.
+It aims to help with compatibility with other mods.
+
+```
+@FunctionalInterface
+public interface Integration {
+
+    String modid(); // Target modid
+
+    default String findLocation(String s) {
+        return this.modid() + ":" + s; //Get a location(/assets) from target mod
+    }
+
+    default boolean isLoaded() {
+        return ModList.get().isLoaded(this.modid()); //Check if the target is loaded
+    }
+}
+
+```
+
+Example:
+Let's say the target is H+.
+
+```
+public static final Integration H_PLUS = () -> "h_plus";
+
+public static void applyMobBuff(SomeBuffApplicator obj) {
+   if(H_PLUS.isLoaded()) {
+      obj.apply(); // Some actions
+   }
+}
+
+@OnlyIn(Dist.CLIENT)
+public static void applyMobBuff(SomeTextureDrawer obj) {
+   if(H_PLUS.isLoaded()) {
+      ResourceLocation rl = H_PLUS.findLocation("asset path");
+      obj.draw(rl);
+   }
+}
+
+```
+
+
