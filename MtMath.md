@@ -1,7 +1,7 @@
-## Vectors:
+## Vectors
 
 
-## Interpolation(BETA):
+## Interpolations (BETA)
 
 
-## Other:
+## Other
