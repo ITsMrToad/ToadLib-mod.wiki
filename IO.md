@@ -1,9 +1,7 @@
 Input-Output(IO) features avaiable since 1.2.0
 > Link: com.mr_toad.lib.mtjava.io
 
-### MTIO:
-
-Utilities collection
+### MTIO - Utilities collection
 
 ```
  public static final ExecutorService IO = Executors.newCachedThreadPool(new ThreadFactoryBuilder().setNameFormat("MTIO-Worker-" + WORKERS.getAndIncrement()).setUncaughtExceptionHandler(MTIO::uncaught).build());
@@ -51,9 +49,7 @@ Other utils needs for new IO pool...
 
 ```
 
-### PathOutputStream
-
-Replace `File` with `Path`, nothing special.
+### PathOutputStream - Replace `File` with `Path`
 
 ```
 public class PathOutputStream extends FileOutputStream {
