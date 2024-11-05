@@ -85,3 +85,46 @@ Queues, Sets and Lists.
 - Byte array
 - Float 
 - Float array
+
+**Concurrents**
+
+
+```
+    public static void shutdownUncommon() {
+        Util.shutdownExecutors();
+        shutdownService(IO); //Shutdown vanilla Background, IO and MTIO pools
+    }
+    
+    //setup uncaught
+    public static void uncaught(Thread pool, Throwable tr) {
+        Util.pauseInIde(tr);
+        if (tr instanceof CompletionException) {
+            tr = tr.getCause();
+        }
+
+        if (tr instanceof ReportedException) {
+            Bootstrap.realStdoutPrintln(((ReportedException)tr).getReport().getFriendlyReport());
+            System.exit(-1);
+        }
+
+        ToadLib.LOGGER.error("Caught exception in thread '{}'", pool, tr);
+    }
+ 
+    //shutdown
+    public static void shutdownService(ExecutorService service) {
+        service.shutdown();
+
+        boolean flag;
+        try {
+            flag = service.awaitTermination(3L, TimeUnit.SECONDS);
+        } catch (InterruptedException interruptedexception) {
+            flag = false;
+        }
+
+        if (!flag) {
+            service.shutdownNow();
+        }
+    }
+
+```
+
