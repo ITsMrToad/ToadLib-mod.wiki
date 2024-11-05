@@ -14,6 +14,11 @@ public interface Integration {
     default boolean isLoaded() {
         return ModList.get().isLoaded(this.modid()); //Check if the target is loaded
     }
+
+    //Since 1.2.0
+    default Optional<ToadConfig> getConfig() {
+        return ToadConfigs.byId(this.modid()); //Get toad config of target
+    }
 }
 
 ```
