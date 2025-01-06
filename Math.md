@@ -127,7 +127,8 @@ Texture examples (20x20):
 ![bounce_in](https://github.com/user-attachments/assets/4f8a8765-3f11-41f9-be0d-a1cc5641ffba)
 ![bounce_inout](https://github.com/user-attachments/assets/7a1d2e01-67b8-4108-8b2b-64475f408f7d)
 ![bounce_out](https://github.com/user-attachments/assets/6aee626b-e042-493c-813b-4b84a2fd5785)
-
+<br/>
+_I don't know how to increase the size without turning the image into a soapy mess, but in the game they are the right size and look kinda normal .-._
 
 In the future there will be keyframes with the help of which and will be animated with interpolations.
 
