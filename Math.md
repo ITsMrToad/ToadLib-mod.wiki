@@ -134,15 +134,11 @@ In the future there will be keyframes with the help of which and will be animate
 ## MtMath:
 
 **Advanced mathematical calculations with float/int/byte and more**
-Exapmle:
-`bfloor(value)` - byte 'floor' method.
-``` 
-// isNaN for BigDeciaml
-public static boolean isNan(BigDecimal decimal) {
-     return Double.isNaN(decimal.doubleValue()); 
-}
-```
-`hypot(value)` - hypot for int. 
+<br/>
+Exapmles:
+- `bfloor(byte value)` - byte 'floor' method.
+- `isNaN(BigDecimal value)` - check NaN for BigDecimal
+- `hypot(value)` - hypot for int. 
 
 **VectorUtils:**
 
