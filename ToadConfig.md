@@ -76,13 +76,13 @@ Palette Demonstration:
 
 You can create your own ConfigEntry. 
 This requires a new type with a unique name.
-```
+```java
 public static final ConfigEntryType FROG_TYPE = new ConfigEntryType("frog_type");
 ```
 Then use it in your ConfigEntry class.
 If you want to add a widget in the GUI to your ConfigEntry.
 
-```
+```java
 //Invoke in you clientSetup
 ConfigEntryWidgetsRegistry.registerMaker(FROG_TYPE /*<-- config entry type*/, FrogType.class /*<-- class of value*/, (owner, nextX, nextY, entry) -> {
        try {
@@ -106,7 +106,7 @@ ConfigEntryWidgetsRegistry.registerMaker(FROG_TYPE /*<-- config entry type*/, Fr
 
 Example:
 
-```
+```java
 public final IntEntry test_int = this.register(new IntEntry("integer", 0).range(-100, 100).addTitle(Component.literal("Integer")));
 
 public ToadLibConfig() {
@@ -125,15 +125,15 @@ public Component title() {
 
 1. Create instance of your config
 
-```
-private static final Supplier<CoolModConfig> CFG = () -> ToadConfigs.create(MODID, new CoolModConfig());
+```java
+private static final Supplier<CoolModConfig> CFG = () -> CoolModConfig::new;
 
-public static ToadLibConfig getConfig() {
+public static CoolModConfig getConfig() {
      return CFG.get();
 }
 ```
 2.For it to load you must additionally have the `ToadConfigs#create` method in your mod's `clientSetup`, otherwise your config will not be visible on the config select screen.
-```
+```java
 private void clientSetup(FMLClientSetupEvent event) {
     event.enqueueWork(() -> {
         ToadConfigs.create(MODID, getConfig());
@@ -147,7 +147,7 @@ Now you can get values of entries, but not everywhere(For example in config mixi
 - Config values are loaded at startup and when resources are reloaded.
 - You can also set config values with `setValue` anywhere.
 - You can register a ticker for your ConfigWidget:
-```
+```java
 registerTicker(ConfigEntryTypes.STRING, w -> { //Invoke in you clientSetup
      if (w instanceof EditBox editBox) {
            editBox.tick(); //Example with edit box
