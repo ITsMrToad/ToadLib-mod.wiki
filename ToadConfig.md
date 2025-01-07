@@ -13,6 +13,7 @@ Have common settings such as:
 - Screen rendering, defaults to true.
 
 **Numeric:**
+<br/>
 ByteEntry, ShortEntry, IntEntry, LongEntry and BigDecimal is numeric.
 In GUI it is rendered as a slider.
 
@@ -33,15 +34,18 @@ It has no additional settings and is limited to -180 - 180 and step is 0.1.
 DegreeValue can be converted to radians by special method.
 
 **Boolean:**
+<br/>
 BoolEntry - simple value without special settings. 
 In GUI it is rendered as a checkbox
 
-**String**
+**String:**
+<br/>
 Text. 
 It has a lot of settings, which are mostly needed for EditBox. 
 As you have already understood, it is rendered in GUI entry as EditBox.
 
 **EnumEntry:**
+<br/>
 EnumEntry is a special value for enum. 
 It is necessary to specify codec. 
 Also has `naming`, this is the relation of enum constant to its name (Component).
@@ -54,6 +58,7 @@ In GUI it is rendered as a cycle-button.
 The enum should be created via `CommonEntries#createEnum`.
 
 **ColorEntry:**
+<br/>
 Color as a simple int.
 There are two constructors - Palette and Cells (define widget on the screen).
 
