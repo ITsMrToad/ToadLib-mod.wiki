@@ -121,22 +121,18 @@ public Component title() {
 > [!NOTE]
 > If you don't want the config to create a screen, then override the shouldCreateScreen method and return false.
 
-## Interactions with the config
+## Interactions with config
 
 1. Create instance of your config
 
 ```java
-private static final Supplier<CoolModConfig> CFG = () -> CoolModConfig::new;
-
-public static CoolModConfig getConfig() {
-     return CFG.get();
-}
+public static final CoolModConfig CFG = new CoolModConfig();
 ```
 2.For it to load you must additionally have the `ToadConfigs#create` method in your mod's `clientSetup`, otherwise your config will not be visible on the config select screen.
 ```java
 private void clientSetup(FMLClientSetupEvent event) {
     event.enqueueWork(() -> {
-        ToadConfigs.create(MODID, getConfig());
+        ToadConfigs.create(MODID, CFG);
     });
 }
 ```
