@@ -4,7 +4,7 @@ By default, config files are saved as .txt, but you can change this.
 ## ConfigEntries
 
 Constructor must-have:
-- _Unique_ name(String), to save/load.
+- <u>Unique</u> name(String), to save/load.
 - Default value.
 
 Have common settings such as:
@@ -118,7 +118,7 @@ public Component title() {
     return Component.literal("CoolMod");
 }
 ```
-> [!NOTE]
+> [!TIP]
 > If you don't want the config to create a screen, then override the shouldCreateScreen method and return false.
 
 ## Interactions with config
