@@ -1,20 +1,14 @@
-
-> Link : lib/mtjava/...
-
 MtJava(Mr.Toad Java extension) - part of toadlib, contains java functions, collections and outher.
 
 ## Primitives
-
-> Link : lib/mtjava/"a primitive"/...
 
 Primitives - byte, short, int, long, float, double, boolean, char.
 String is not a primitive, but is included here for convenience.
 
 **Functions:**
-> Link : lib/mtjava/"a primitive"/func
 
 - 'To' / 'ToBi' function  
-```
+```java
 @FunctionalInterface
 public interface ToShortFunction<T> {
     //Get short by 'T' obj
@@ -23,7 +17,7 @@ public interface ToShortFunction<T> {
 ``` 
 - 'From' or 'Function' / 'BiFucntion' function
 
-```
+```java
 @FunctionalInterface
 public interface FloatFunction<R> {
     //Get 'R' using float 
@@ -32,7 +26,7 @@ public interface FloatFunction<R> {
 ```
 
 - Supplier 
-```
+```java
 @FunctionalInterface
 public interface StringSupplier {
     // Get value in a functional style
@@ -40,7 +34,7 @@ public interface StringSupplier {
 }
 ```
 - Predicate / BiPredicate
-```
+```java
 @FunctionalInterface
 public interface StringBiPredicate {
     // Predicate / BiPredicate - tester
@@ -48,7 +42,7 @@ public interface StringBiPredicate {
 }
 ```
 - Consumer
-```
+```java
 @FunctionalInterface
 public interface StringConsumer {
 
@@ -69,14 +63,12 @@ public interface StringConsumer {
 
 **Pairs/Triplets/Quadruplets:**
 
-> Link : lib/mtjava/"a primitive"
-> Link : lib/mtjava/util/'quad or triplet or quadruplet'/primitive
-
 Basic interpreting tri, quad, pair for primitives.
 
 ## Collections
 
 Queues, Sets and Lists.
+Executable collections - store `Runnable` and run them one by one via their own `run`
 
 ## Concurrent
 
@@ -88,8 +80,7 @@ Queues, Sets and Lists.
 
 **Concurrents**
 
-
-```
+```java
     public static void shutdownUncommon() {
         Util.shutdownExecutors();
         shutdownService(IO); //Shutdown vanilla Background, IO and MTIO pools
