@@ -1,7 +1,7 @@
 Simple functional interface - ```lib/api/integration/Integration.class```.
 It aims to help with compatibility with other mods.
 
-```
+```java
 @FunctionalInterface
 public interface Integration {
 
@@ -26,7 +26,7 @@ public interface Integration {
 Example:
 Let's say the target is H+.
 
-```
+```java
 public static final Integration H_PLUS = () -> "h_plus";
 
 public static void applyMobBuff(SomeBuffApplicator obj) {
