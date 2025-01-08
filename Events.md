@@ -1,6 +1,6 @@
 1. ChunkTickEvent.
 Called every tick in the chunk, has start(before minecraft) and end(after)
-```
+```java
 @SubscribeEvent
 public static void onChunkTickStart(ChunkTickEvent.Start event) {
        LOGGER.info("Ticking before minecraft...");
@@ -14,7 +14,7 @@ public static void onChunkTickEnd(ChunkTickEvent.End event) {
 ```
 2.RegisterCustomSpawnersEvent
 Registers net.minecraft.world.level.CustomSpawner for a particular dimension.
-```
+```java
 @SubscribeEvent
 public static void registerSpawners(RegisterCustomSpawners event) {
        event.register(new CustomSpawnerHolder((serverLevel, enemies, friendlies) -> {
@@ -25,7 +25,7 @@ public static void registerSpawners(RegisterCustomSpawners event) {
 ```
 3. RegisterImmuneEvent 
 Registers immunity to a certain effect for a certain EntityType.
-```
+```java
 @SubscribeEvent
 public static void immuneRegister(RegisterImmuneEvent event) {
        event.register(EntityType.PLAYER, MobEffects.REGENERATION); //Now the player will not be able to get the regeneration effect.
